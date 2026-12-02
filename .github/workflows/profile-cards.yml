@@ -15,7 +15,7 @@ jobs:
   cards:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
       - uses: vn7n24fzkq/github-profile-summary-cards@release
         env:
           # Optional: add a PAT as SUMMARY_GITHUB_TOKEN to include private contributions.
