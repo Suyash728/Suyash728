@@ -35,7 +35,7 @@ Mechanical checks for AI-written code: it finds hallucinated APIs, slopsquatted 
 </td>
 <td width="50%" valign="top">
 
-#### [MediSync](https://github.com/Suyash728/MediSync) · [demo](https://medi-sync-livid.vercel.app)
+#### [MediSync](https://github.com/Suyash728/MediSync) 
 AI patient portal with RAG over medical records that sticks to the source, live clinical suggestions and text-to-speech in Indian languages.
 
 `Next.js` `FastAPI` `Supabase` `RAG`
